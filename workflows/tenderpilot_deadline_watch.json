@@ -1,0 +1,150 @@
+{
+  "name": "TenderPilot 3 - Deadline Watch (Daily Escalation)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "cronExpression",
+              "expression": "0 8 * * *"
+            }
+          ]
+        }
+      },
+      "id": "47748a9b-6ba7-4d71-affa-f139d5da93de",
+      "name": "Schedule - Daily 08:00",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "read",
+        "documentId": {
+          "value": "REPLACE_WITH_SHEET_ID",
+          "mode": "id"
+        },
+        "sheetName": "Tender Log"
+      },
+      "id": "9796a1b3-f005-4075-9675-19f9292db94a",
+      "name": "Google Sheets - Read Tender Log",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.2,
+      "position": [
+        480,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "const now = new Date();\nreturn items.filter(it => {\n  const d = new Date(it.json.deadline);\n  const days = (d - now) / 86400000;\n  return days >= 0 && days <= 7 && (it.json.status || '').toLowerCase() === 'undecided';\n});"
+      },
+      "id": "ff2f05ea-c641-4010-a100-151d17d31990",
+      "name": "Filter - Deadline <= 7 days & Undecided",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        740,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true
+          },
+          "conditions": [
+            {
+              "leftValue": "={{ $json.file_name }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty"
+              }
+            }
+          ],
+          "combinator": "and"
+        }
+      },
+      "id": "7ac35b7f-462c-4585-a5b5-8a213e0f0c29",
+      "name": "IF - Any Urgent Tender",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        980,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "REPLACE_WITH_CHAT_ID",
+        "text": "=REMINDER: tender {{ $json.file_name }} (score {{ $json.score }}, {{ $json.recommendation }}) reaches its submission deadline on {{ $json.deadline }} and is still UNDECIDED. Please decide today.",
+        "additionalFields": {}
+      },
+      "id": "aba39d8b-198b-4a80-ad13-129eed8ecac0",
+      "name": "Telegram - Escalate to BD Group",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        1240,
+        220
+      ]
+    }
+  ],
+  "connections": {
+    "Schedule - Daily 08:00": {
+      "main": [
+        [
+          {
+            "node": "Google Sheets - Read Tender Log",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Sheets - Read Tender Log": {
+      "main": [
+        [
+          {
+            "node": "Filter - Deadline <= 7 days & Undecided",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Filter - Deadline <= 7 days & Undecided": {
+      "main": [
+        [
+          {
+            "node": "IF - Any Urgent Tender",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "IF - Any Urgent Tender": {
+      "main": [
+        [
+          {
+            "node": "Telegram - Escalate to BD Group",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "pinData": {}
+}

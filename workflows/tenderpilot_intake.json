@@ -1,0 +1,207 @@
+{
+  "name": "TenderPilot 1 - Intake (Email/Drive/Form -> Analyze)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "tenderpilot/upload",
+        "responseMode": "lastNode",
+        "options": {}
+      },
+      "id": "ab7c1a75-fdbb-4ab7-bb46-44f6d8a85d9e",
+      "name": "Webhook - Form Upload",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "mailbox": "INBOX",
+        "options": {
+          "customEmailConfig": ""
+        }
+      },
+      "id": "55ec98f3-37c6-48d6-88c2-e18d0845692a",
+      "name": "Email Trigger - Tender Inbox",
+      "type": "n8n-nodes-base.emailReadImap",
+      "typeVersion": 2,
+      "position": [
+        240,
+        120
+      ]
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "event": "fileCreated"
+      },
+      "id": "f77410cc-2fd6-4e37-8056-732ba9f0d2b4",
+      "name": "Google Drive Trigger - Tender Folder",
+      "type": "n8n-nodes-base.googleDriveTrigger",
+      "typeVersion": 1,
+      "position": [
+        240,
+        480
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://localhost:8000/analyze",
+        "sendBody": true,
+        "contentType": "multipart-form-data",
+        "bodyParameters": {
+          "parameters": [
+            {
+              "name": "file",
+              "parameterType": "formBinaryData",
+              "inputDataFieldName": "data"
+            }
+          ]
+        },
+        "options": {
+          "timeout": 600000
+        }
+      },
+      "id": "c0536532-90b7-402f-955b-d1ed527b5f9e",
+      "name": "POST /analyze (TenderPilot API)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        520,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "a1",
+              "name": "analysis_id",
+              "type": "string",
+              "value": "={{ $json.id }}"
+            },
+            {
+              "id": "a2",
+              "name": "file_name",
+              "type": "string",
+              "value": "={{ $json.file_name }}"
+            },
+            {
+              "id": "a3",
+              "name": "score",
+              "type": "number",
+              "value": "={{ $json.gonogo.score }}"
+            },
+            {
+              "id": "a4",
+              "name": "recommendation",
+              "type": "string",
+              "value": "={{ $json.gonogo.recommendation }}"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "id": "2cf6e5fa-62fd-45df-8a31-61afc42fa371",
+      "name": "Extract Result Fields",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        780,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "workflowId": {
+          "value": "REPLACE_WITH_DISTRIBUTION_WORKFLOW_ID",
+          "mode": "id"
+        },
+        "options": {
+          "waitForSubWorkflow": true
+        }
+      },
+      "id": "fea20784-e4dd-420b-bafd-aae57c79c106",
+      "name": "Run Distribution Workflow",
+      "type": "n8n-nodes-base.executeWorkflow",
+      "typeVersion": 1.1,
+      "position": [
+        1040,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Webhook - Form Upload": {
+      "main": [
+        [
+          {
+            "node": "POST /analyze (TenderPilot API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email Trigger - Tender Inbox": {
+      "main": [
+        [
+          {
+            "node": "POST /analyze (TenderPilot API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Drive Trigger - Tender Folder": {
+      "main": [
+        [
+          {
+            "node": "POST /analyze (TenderPilot API)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "POST /analyze (TenderPilot API)": {
+      "main": [
+        [
+          {
+            "node": "Extract Result Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Result Fields": {
+      "main": [
+        [
+          {
+            "node": "Run Distribution Workflow",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "pinData": {}
+}

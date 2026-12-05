@@ -1,0 +1,199 @@
+{
+  "name": "TenderPilot 2 - Distribution (Email/Telegram/Drive/Calendar/Sheets)",
+  "nodes": [
+    {
+      "parameters": {
+        "inputSource": "workflowInputs"
+      },
+      "id": "bfbec57a-9677-4a2f-9e0c-7dca6fef557f",
+      "name": "When Called by Intake Workflow",
+      "type": "n8n-nodes-base.executeWorkflowTrigger",
+      "typeVersion": 1.1,
+      "position": [
+        240,
+        320
+      ]
+    },
+    {
+      "parameters": {
+        "fromEmail": "tenderpilot@yourcompany.example",
+        "toEmail": "bd-team@yourcompany.example",
+        "subject": "=TenderPilot: {{ $json.file_name }} - {{ $json.recommendation }} ({{ $json.score }})",
+        "emailType": "text",
+        "text": "=Analysis {{ $json.analysis_id }} finished. Download the compliance matrix and summary from the report links in the analysis JSON.",
+        "options": {}
+      },
+      "id": "9bb424e6-a97c-42eb-8646-d493029ebe85",
+      "name": "Send Summary Email to BD Team",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [
+        500,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "chatId": "REPLACE_WITH_CHAT_ID",
+        "text": "=TenderPilot analysed {{ $json.file_name }}: {{ $json.recommendation }} (score {{ $json.score }}). Analysis ID {{ $json.analysis_id }}.",
+        "additionalFields": {}
+      },
+      "id": "dcc2d983-908b-46eb-bf44-c44c96752d34",
+      "name": "Telegram - Notify BD Group",
+      "type": "n8n-nodes-base.telegram",
+      "typeVersion": 1.2,
+      "position": [
+        500,
+        380
+      ]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=http://localhost:8000/report/{{ $json.analysis_id }}?kind=matrix_xlsx",
+        "options": {
+          "response": {
+            "responseFormat": "file"
+          }
+        }
+      },
+      "id": "7a3bb559-436d-4b87-9221-5e018794b410",
+      "name": "GET Matrix XLSX from API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        500,
+        560
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "upload",
+        "name": "=TenderPilot_{{ $json.file_name }}_matrix.xlsx",
+        "folderId": {
+          "value": "REPLACE_WITH_DRIVE_FOLDER_ID",
+          "mode": "id"
+        }
+      },
+      "id": "0f0dea11-b037-4d83-b83d-c49b1998116a",
+      "name": "Google Drive - Upload Matrix",
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        780,
+        560
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "create",
+        "calendar": {
+          "value": "REPLACE_WITH_CALENDAR_ID",
+          "mode": "id"
+        },
+        "summary": "=BID DEADLINE - {{ $json.file_name }}",
+        "description": "=Created by TenderPilot from the .ics key dates of analysis {{ $json.analysis_id }}. Import the generated .ics for all dates (deadline, pre-bid meeting) with H-7 and H-2 reminders.",
+        "additionalFields": {
+          "reminders": {
+            "useDefaultReminders": false,
+            "reminder": [
+              {
+                "method": "popup",
+                "minutes": 10080
+              },
+              {
+                "method": "popup",
+                "minutes": 2880
+              }
+            ]
+          }
+        }
+      },
+      "id": "f867f8f5-7830-4031-baa1-749d7297fc1a",
+      "name": "Google Calendar - Create Deadline Events",
+      "type": "n8n-nodes-base.googleCalendar",
+      "typeVersion": 1.3,
+      "position": [
+        780,
+        200
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "value": "REPLACE_WITH_SHEET_ID",
+          "mode": "id"
+        },
+        "sheetName": "Tender Log",
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "file_name": "={{ $json.file_name }}",
+            "analysis_id": "={{ $json.analysis_id }}",
+            "score": "={{ $json.score }}",
+            "recommendation": "={{ $json.recommendation }}",
+            "status": "undecided"
+          }
+        }
+      },
+      "id": "dcea1f0a-76c1-43be-9f99-a05f4c426d81",
+      "name": "Google Sheets - Append Tender Log",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.2,
+      "position": [
+        780,
+        380
+      ]
+    }
+  ],
+  "connections": {
+    "When Called by Intake Workflow": {
+      "main": [
+        [
+          {
+            "node": "Send Summary Email to BD Team",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Telegram - Notify BD Group",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "GET Matrix XLSX from API",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Google Calendar - Create Deadline Events",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Google Sheets - Append Tender Log",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GET Matrix XLSX from API": {
+      "main": [
+        [
+          {
+            "node": "Google Drive - Upload Matrix",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "staticData": null,
+  "pinData": {}
+}
