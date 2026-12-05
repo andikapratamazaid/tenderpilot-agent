@@ -1,0 +1,916 @@
+[
+  {
+    "doc": "sample_1_epc_office_building",
+    "title": "Design and Construction of a 12-Storey Office Building (EPC/Turnkey) - FICTIONAL SAMPLE",
+    "fictional": true,
+    "pages": 39,
+    "facts_extracted": 16,
+    "matrix_rows": 164,
+    "requirement_rows": 150,
+    "gonogo": {
+      "score": 85.0,
+      "recommendation": "GO"
+    },
+    "commercial_fact_recall": 1.0,
+    "requirement_recall": 0.68,
+    "matrix_precision_vs_key": 0.113,
+    "fact_detail": [
+      {
+        "key": "submission_deadline",
+        "type": "submission_deadline",
+        "expected": "27 February 2026",
+        "found": true,
+        "found_value": "27 February 2026",
+        "page": 6
+      },
+      {
+        "key": "pre_bid_meeting",
+        "type": "pre_bid_meeting",
+        "expected": "28 January 2026",
+        "found": true,
+        "found_value": "28 January 2026",
+        "page": 2
+      },
+      {
+        "key": "bid_security",
+        "type": "bid_security",
+        "expected": "USD 150,000 (2 percent)",
+        "found": true,
+        "found_value": "USD 150,000",
+        "page": 6
+      },
+      {
+        "key": "bid_validity",
+        "type": "bid_validity",
+        "expected": "120 days",
+        "found": true,
+        "found_value": "120 (one hundred twenty) calendar days",
+        "page": 6
+      },
+      {
+        "key": "performance_security",
+        "type": "performance_security",
+        "expected": "10 percent",
+        "found": true,
+        "found_value": "10 percent",
+        "page": 32
+      },
+      {
+        "key": "liquidated_damages",
+        "type": "liquidated_damages",
+        "expected": "0.1 percent per day",
+        "found": true,
+        "found_value": "0.1 percent per day",
+        "page": 32
+      },
+      {
+        "key": "ld_cap",
+        "type": "ld_cap",
+        "expected": "10 percent",
+        "found": true,
+        "found_value": "10 percent",
+        "page": 32
+      },
+      {
+        "key": "payment_terms",
+        "type": "payment_terms",
+        "expected": "within 45 days",
+        "found": true,
+        "found_value": "within 45 days",
+        "page": 32
+      },
+      {
+        "key": "retention",
+        "type": "retention",
+        "expected": "5 percent",
+        "found": true,
+        "found_value": "5 percent",
+        "page": 32
+      },
+      {
+        "key": "advance_payment",
+        "type": "advance_payment",
+        "expected": "15 percent",
+        "found": true,
+        "found_value": "15 percent",
+        "page": 32
+      },
+      {
+        "key": "contract_duration",
+        "type": "contract_duration",
+        "expected": "540 days",
+        "found": true,
+        "found_value": "540 (five hundred forty) calendar days",
+        "page": 32
+      },
+      {
+        "key": "defects_liability_period",
+        "type": "defects_liability_period",
+        "expected": "365 days",
+        "found": true,
+        "found_value": "365 (three hundred sixty-five) days",
+        "page": 32
+      },
+      {
+        "key": "estimated_contract_value",
+        "type": "estimated_contract_value",
+        "expected": "USD 7,500,000",
+        "found": true,
+        "found_value": "USD 7,500,000",
+        "page": 2
+      },
+      {
+        "key": "currency",
+        "type": "currency",
+        "expected": "USD",
+        "found": true,
+        "found_value": "USD",
+        "page": 1
+      }
+    ],
+    "requirement_detail": [
+      {
+        "id": "SAMPLE1-R01",
+        "signature": "two (2) similar EPC building projects",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R02",
+        "signature": "average annual turnover of at least USD 10,000,000",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R03",
+        "signature": "audited financial statements for the last three (3) years",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R04",
+        "signature": "Project Manager with at least ten (10) years of experience",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R05",
+        "signature": "Design Manager who is a licensed professional engineer",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R06",
+        "signature": "ISO 9001:2015 quality management certification",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R07",
+        "signature": "blacklisted or debarred by any government agency",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R08",
+        "signature": "Joint ventures are permitted with a maximum of three (3) members",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R09",
+        "signature": "geotechnical investigation of the Site",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R10",
+        "signature": "obtain all construction permits required under Indonesian law",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R11",
+        "signature": "construction programme in Primavera P6 or Microsoft Project format",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R12",
+        "signature": "full-time Safety Officer on Site",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R13",
+        "signature": "minimum compressive strength of 35 MPa",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R14",
+        "signature": "SNI 1726:2019",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R15",
+        "signature": "IEC 60364",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R16",
+        "signature": "building management system (BMS)",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R17",
+        "signature": "double-glazed low-e glass",
+        "found": true
+      },
+      {
+        "id": "SAMPLE1-R18",
+        "signature": "Contractor's All Risks (CAR) insurance",
+        "found": false
+      },
+      {
+        "id": "SAMPLE1-R19",
+        "signature": "not subcontract more than thirty (30) percent",
+        "found": false
+      },
+      {
+        "id": "SAMPLE1-R20",
+        "signature": "implement an HSE plan approved by the Engineer",
+        "found": false
+      },
+      {
+        "id": "SAMPLE1-R21",
+        "signature": "arbitration administered by BANI",
+        "found": false
+      },
+      {
+        "id": "SAMPLE1-R22",
+        "signature": "monthly progress reports",
+        "found": false
+      },
+      {
+        "id": "SAMPLE1-R23",
+        "signature": "Performance Security in the amount of 10 percent",
+        "found": false
+      },
+      {
+        "id": "SAMPLE1-R24",
+        "signature": "Advance Payment of 15 percent",
+        "found": false
+      },
+      {
+        "id": "SAMPLE1-R25",
+        "signature": "Retention of 5 percent shall be deducted",
+        "found": false
+      }
+    ]
+  },
+  {
+    "doc": "sample_2_mining_haulage_services",
+    "title": "Ore Haulage Services for the Kencana Nickel Mine - FICTIONAL SAMPLE",
+    "fictional": true,
+    "pages": 28,
+    "facts_extracted": 14,
+    "matrix_rows": 162,
+    "requirement_rows": 150,
+    "gonogo": {
+      "score": 93.0,
+      "recommendation": "GO"
+    },
+    "commercial_fact_recall": 0.929,
+    "requirement_recall": 0.76,
+    "matrix_precision_vs_key": 0.113,
+    "fact_detail": [
+      {
+        "key": "submission_deadline",
+        "type": "submission_deadline",
+        "expected": "20 March 2026",
+        "found": true,
+        "found_value": "20 March 2026",
+        "page": 5
+      },
+      {
+        "key": "site_visit",
+        "type": "pre_bid_meeting",
+        "expected": "10 February 2026",
+        "found": true,
+        "found_value": "10 February 2026",
+        "page": 2
+      },
+      {
+        "key": "bid_security",
+        "type": "bid_security",
+        "expected": "IDR 500,000,000",
+        "found": true,
+        "found_value": "IDR 500,000,000",
+        "page": 5
+      },
+      {
+        "key": "bid_validity",
+        "type": "bid_validity",
+        "expected": "90 days",
+        "found": true,
+        "found_value": "90 (ninety) calendar days",
+        "page": 5
+      },
+      {
+        "key": "performance_security",
+        "type": "performance_security",
+        "expected": "5 percent",
+        "found": true,
+        "found_value": "5 percent",
+        "page": 24
+      },
+      {
+        "key": "liquidated_damages",
+        "type": "liquidated_damages",
+        "expected": "0.2 percent per day",
+        "found": true,
+        "found_value": "0.2 percent per day",
+        "page": 24
+      },
+      {
+        "key": "ld_cap",
+        "type": "ld_cap",
+        "expected": "10 percent",
+        "found": true,
+        "found_value": "10 percent",
+        "page": 24
+      },
+      {
+        "key": "payment_terms",
+        "type": "payment_terms",
+        "expected": "within 30 days",
+        "found": true,
+        "found_value": "within 30 days",
+        "page": 24
+      },
+      {
+        "key": "contract_duration",
+        "type": "contract_duration",
+        "expected": "36 months",
+        "found": true,
+        "found_value": "36 (thirty-six) months",
+        "page": 24
+      },
+      {
+        "key": "estimated_contract_value",
+        "type": "estimated_contract_value",
+        "expected": "IDR 48,000,000,000",
+        "found": true,
+        "found_value": "IDR 48,000,000,000",
+        "page": 2
+      },
+      {
+        "key": "currency",
+        "type": "currency",
+        "expected": "IDR",
+        "found": true,
+        "found_value": "IDR",
+        "page": 1
+      },
+      {
+        "key": "monthly_volume",
+        "type": "production_volume",
+        "expected": "150,000 wmt per month",
+        "found": true,
+        "found_value": "150,000 wmt per month",
+        "page": 7
+      },
+      {
+        "key": "advance_payment",
+        "type": "advance_payment",
+        "expected": "none (mobilisation fee 3 percent)",
+        "found": true,
+        "found_value": "none",
+        "page": 24
+      },
+      {
+        "key": "extension_option",
+        "type": "extension_option",
+        "expected": "12 months",
+        "found": false,
+        "found_value": null,
+        "page": null
+      }
+    ],
+    "requirement_detail": [
+      {
+        "id": "SAMPLE2-R01",
+        "signature": "five (5) years of experience in mining haulage",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R02",
+        "signature": "minimum annual volume of 1,000,000 wmt",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R03",
+        "signature": "fleet of at least forty (40) dump trucks",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R04",
+        "signature": "valid IUJP (Mining Services Business License)",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R05",
+        "signature": "Contract Manager with at least seven (7) years of experience",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R06",
+        "signature": "lost time injury frequency rate (LTIFR) of less than 1.0",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R07",
+        "signature": "maintain the haul road, including grading at least twice per shift",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R08",
+        "signature": "weigh every load at the weighbridge",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R09",
+        "signature": "provide all fuel, lubricants, tyres and spare parts",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R10",
+        "signature": "SIM B2 driving license",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R11",
+        "signature": "GPS tracking system and fatigue monitoring device",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R12",
+        "signature": "Journey Management Plan",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R13",
+        "signature": "daily pre-start inspections of every unit",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R14",
+        "signature": "personal protective equipment (PPE)",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R15",
+        "signature": "report every incident, near miss and unsafe condition",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R16",
+        "signature": "Mining Safety Management System (SMKP)",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R17",
+        "signature": "third-party liability insurance with a minimum coverage of IDR 5,000,000,000",
+        "found": false
+      },
+      {
+        "id": "SAMPLE2-R18",
+        "signature": "subcontracting of tyre and workshop services is permitted",
+        "found": false
+      },
+      {
+        "id": "SAMPLE2-R19",
+        "signature": "arbitration in Makassar",
+        "found": false
+      },
+      {
+        "id": "SAMPLE2-R20",
+        "signature": "weekly production and safety reports every Monday",
+        "found": false
+      },
+      {
+        "id": "SAMPLE2-R21",
+        "signature": "Performance Security in the amount of 5 percent",
+        "found": false
+      },
+      {
+        "id": "SAMPLE2-R22",
+        "signature": "mobilisation fee of 3 percent",
+        "found": false
+      },
+      {
+        "id": "SAMPLE2-R23",
+        "signature": "minimum capacity of thirty (30) tonnes each",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R24",
+        "signature": "haul road of approximately 12 kilometres",
+        "found": true
+      },
+      {
+        "id": "SAMPLE2-R25",
+        "signature": "planned production volume of 150,000 wmt per month",
+        "found": true
+      }
+    ]
+  },
+  {
+    "doc": "real_1_bpdlh_indonesia_rfb_2025",
+    "title": "Request for Bids - Non-Consulting Services: Event Organizers for Dissemination of PP 27 of 2025 (M4CR), Indonesian Environmental Fund (BPDLH), RFB No. 057/BPDLH/POKJA.PROJECT/2025",
+    "fictional": false,
+    "pages": 152,
+    "facts_extracted": 11,
+    "matrix_rows": 159,
+    "requirement_rows": 150,
+    "gonogo": {
+      "score": 80.5,
+      "recommendation": "GO"
+    },
+    "commercial_fact_recall": 1.0,
+    "requirement_recall": 0.25,
+    "matrix_precision_vs_key": 0.02,
+    "fact_detail": [
+      {
+        "key": "issue_date",
+        "type": "issue_date",
+        "expected": "6 October 2025",
+        "found": true,
+        "found_value": "6 October 2025",
+        "page": 7
+      },
+      {
+        "key": "submission_deadline",
+        "type": "submission_deadline",
+        "expected": "10 October 2025 (BDS ITB 23.1)",
+        "found": true,
+        "found_value": "10 October 2025",
+        "page": 41
+      },
+      {
+        "key": "bid_validity",
+        "type": "bid_validity",
+        "expected": "21 days (BDS ITB 19.1)",
+        "found": true,
+        "found_value": "21 days",
+        "page": 41
+      },
+      {
+        "key": "bid_security",
+        "type": "bid_security",
+        "expected": "Not required (BDS ITB 20.1)",
+        "found": true,
+        "found_value": "not required",
+        "page": 26
+      },
+      {
+        "key": "estimated_contract_value",
+        "type": "estimated_contract_value",
+        "expected": "Rp 3.350.000.000 (Financing Agreement amount, BDS ITB 2.1)",
+        "found": true,
+        "found_value": "Rp 3.350.000.000",
+        "page": 39
+      },
+      {
+        "key": "currency",
+        "type": "currency",
+        "expected": "IDR (BDS ITB 33.1 evaluation currency)",
+        "found": true,
+        "found_value": "IDR",
+        "page": 7
+      }
+    ],
+    "requirement_detail": [
+      {
+        "id": "R1",
+        "signature": "members in the Joint Venture",
+        "found": false
+      },
+      {
+        "id": "R2",
+        "signature": "Alternative Bids shall not be considered",
+        "found": true
+      },
+      {
+        "id": "R3",
+        "signature": "Bid Security shall not be required",
+        "found": false
+      },
+      {
+        "id": "R4",
+        "signature": "Beneficial Ownership Disclosure Form",
+        "found": false
+      },
+      {
+        "id": "R5",
+        "signature": "subject to adjustment during the performance",
+        "found": true
+      },
+      {
+        "id": "R6",
+        "signature": "confirmation of authorization to sign",
+        "found": false
+      },
+      {
+        "id": "R7",
+        "signature": "Bids must be delivered",
+        "found": true
+      },
+      {
+        "id": "R8",
+        "signature": "additional documents in its Bid",
+        "found": false
+      },
+      {
+        "id": "R9",
+        "signature": "pay liquidated damages",
+        "found": false
+      },
+      {
+        "id": "R10",
+        "signature": "furnish the Performance Security",
+        "found": false
+      },
+      {
+        "id": "R11",
+        "signature": "Average Annual Turnover",
+        "found": false
+      },
+      {
+        "id": "R12",
+        "signature": "net of other contractual commitments",
+        "found": false
+      }
+    ]
+  },
+  {
+    "doc": "real_2_kemdiktisaintek_dokpil_2025",
+    "title": "Dokumen Pemilihan Pekerjaan Konstruksi No. 1562.2/A6./-/LK.00.00/2-3/X/2025 - Pembangunan SMA Unggul Garuda, Kabupaten Belitung Timur (Kemdiktisaintek)",
+    "fictional": false,
+    "pages": 219,
+    "facts_extracted": 26,
+    "matrix_rows": 175,
+    "requirement_rows": 150,
+    "gonogo": {
+      "score": 78.0,
+      "recommendation": "GO"
+    },
+    "commercial_fact_recall": 0.625,
+    "requirement_recall": 0.583,
+    "matrix_precision_vs_key": 0.047,
+    "fact_detail": [
+      {
+        "key": "issue_date",
+        "type": "issue_date",
+        "expected": "23 Oktober 2025",
+        "found": false,
+        "found_value": null,
+        "page": null
+      },
+      {
+        "key": "pre_bid_meeting",
+        "type": "pre_bid_meeting",
+        "expected": "28 Oktober 2025 (peninjauan lapangan, LDP E)",
+        "found": true,
+        "found_value": "28 Oktober 2025",
+        "page": 66
+      },
+      {
+        "key": "contract_duration",
+        "type": "contract_duration",
+        "expected": "240 hari kalender sejak SPMK (LDP C)",
+        "found": true,
+        "found_value": "240 ( Dua Ratus Empat Puluh ) hari",
+        "page": 66
+      },
+      {
+        "key": "bid_security",
+        "type": "bid_security",
+        "expected": "Rp 6.654.364.560 (3% dari HPS, LDP I)",
+        "found": false,
+        "found_value": null,
+        "page": null
+      },
+      {
+        "key": "performance_security",
+        "type": "performance_security",
+        "expected": "5% dari nilai kontrak (bentuk SPPBJ)",
+        "found": true,
+        "found_value": "5 percent",
+        "page": 15
+      },
+      {
+        "key": "advance_payment",
+        "type": "advance_payment",
+        "expected": "Paling tinggi 20% (15% untuk kontrak tahun jamak)",
+        "found": true,
+        "found_value": "50 percent",
+        "page": 157
+      },
+      {
+        "key": "liquidated_damages",
+        "type": "liquidated_damages",
+        "expected": "1/1000 (0,1%) dari nilai kontrak per hari keterlambatan (SSKK)",
+        "found": false,
+        "found_value": null,
+        "page": null
+      },
+      {
+        "key": "currency",
+        "type": "currency",
+        "expected": "IDR",
+        "found": true,
+        "found_value": "IDR",
+        "page": 15
+      }
+    ],
+    "requirement_detail": [
+      {
+        "id": "R1",
+        "signature": "perizinan berusaha di bidang Jasa Konstruksi",
+        "found": true
+      },
+      {
+        "id": "R2",
+        "signature": "pengalaman paling kurang",
+        "found": true
+      },
+      {
+        "id": "R3",
+        "signature": "Kemampuan Dasar",
+        "found": false
+      },
+      {
+        "id": "R4",
+        "signature": "Sisa Kemampuan Paket",
+        "found": false
+      },
+      {
+        "id": "R5",
+        "signature": "Tidak masuk dalam Daftar Hitam",
+        "found": false
+      },
+      {
+        "id": "R6",
+        "signature": "rencana keselamatan konstruksi",
+        "found": true
+      },
+      {
+        "id": "R7",
+        "signature": "ISO 9001",
+        "found": false
+      },
+      {
+        "id": "R8",
+        "signature": "peralatan utama",
+        "found": true
+      },
+      {
+        "id": "R9",
+        "signature": "personel manajerial",
+        "found": true
+      },
+      {
+        "id": "R10",
+        "signature": "Jaminan Sanggah Banding",
+        "found": true
+      },
+      {
+        "id": "R11",
+        "signature": "akta pendirian perusahaan",
+        "found": false
+      },
+      {
+        "id": "R12",
+        "signature": "NPWP valid",
+        "found": true
+      }
+    ]
+  },
+  {
+    "doc": "real_3_banten_dokpil_2025",
+    "title": "Dokumen Pemilihan No. 10053892000/DOKPIL/Pokja.345-DINDIKBUD-PK/BPBJ/2025 - Pembangunan Unit Sekolah Baru (USB) SMAN 9 Kota Serang, Provinsi Banten",
+    "fictional": false,
+    "pages": 63,
+    "facts_extracted": 15,
+    "matrix_rows": 60,
+    "requirement_rows": 46,
+    "gonogo": {
+      "score": 72.5,
+      "recommendation": "GO WITH NOTES"
+    },
+    "commercial_fact_recall": 0.833,
+    "requirement_recall": 0.667,
+    "matrix_precision_vs_key": 0.174,
+    "fact_detail": [
+      {
+        "key": "issue_date",
+        "type": "issue_date",
+        "expected": "18 Juli 2025",
+        "found": false,
+        "found_value": null,
+        "page": null
+      },
+      {
+        "key": "contract_duration",
+        "type": "contract_duration",
+        "expected": "150 hari kalender sejak SPMK (LDP C)",
+        "found": true,
+        "found_value": "150 (seratus lima puluh) hari",
+        "page": 60
+      },
+      {
+        "key": "estimated_contract_value",
+        "type": "estimated_contract_value",
+        "expected": "HPS Rp 13.628.443.000,00 (LDP D; pagu Rp 14.000.000.000,00)",
+        "found": true,
+        "found_value": "Rp. 14.000.000.000,00",
+        "page": 60
+      },
+      {
+        "key": "bid_security",
+        "type": "bid_security",
+        "expected": "Rp 272.568.860,00 (LDP H)",
+        "found": true,
+        "found_value": "Rp. 272.568.860,00",
+        "page": 62
+      },
+      {
+        "key": "performance_security",
+        "type": "performance_security",
+        "expected": "5% dari nilai kontrak (IKP 42.3)",
+        "found": true,
+        "found_value": "5 percent",
+        "page": 14
+      },
+      {
+        "key": "currency",
+        "type": "currency",
+        "expected": "IDR",
+        "found": true,
+        "found_value": "IDR",
+        "page": 14
+      }
+    ],
+    "requirement_detail": [
+      {
+        "id": "R1",
+        "signature": "jumlah anggota KSO",
+        "found": false
+      },
+      {
+        "id": "R2",
+        "signature": "Tingkat Komponen Dalam Negeri",
+        "found": false
+      },
+      {
+        "id": "R3",
+        "signature": "analisa harga satuan",
+        "found": true
+      },
+      {
+        "id": "R4",
+        "signature": "rencana keselamatan konstruksi",
+        "found": true
+      },
+      {
+        "id": "R5",
+        "signature": "dukungan bahan",
+        "found": false
+      },
+      {
+        "id": "R6",
+        "signature": "peralatan utama",
+        "found": true
+      },
+      {
+        "id": "R7",
+        "signature": "personel manajerial",
+        "found": false
+      },
+      {
+        "id": "R8",
+        "signature": "dicairkan tanpa syarat",
+        "found": true
+      },
+      {
+        "id": "R9",
+        "signature": "metode pelaksanaan pekerjaan",
+        "found": true
+      },
+      {
+        "id": "R10",
+        "signature": "Jaminan Sanggah Banding",
+        "found": true
+      },
+      {
+        "id": "R11",
+        "signature": "Perjanjian Kerja Sama Operasi",
+        "found": true
+      },
+      {
+        "id": "R12",
+        "signature": "disubkontrakkan",
+        "found": true
+      }
+    ]
+  }
+]

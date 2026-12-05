@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TenderPilot Agent//EN
+BEGIN:VEVENT
+UID:tenderpilot-0-20260210@local
+DTSTART;VALUE=DATE:20260210
+SUMMARY:Pre-bid meeting / site visit - sample_2_mining_haulage_services
+DESCRIPTION:1.4 A mandatory site visit will be held on 10 February 2026 at 09:00 hours (WITA) at the Kencana mine site office.
+END:VEVENT
+BEGIN:VEVENT
+UID:tenderpilot-1-20260320@local
+DTSTART;VALUE=DATE:20260320
+SUMMARY:BID SUBMISSION DEADLINE - sample_2_mining_haulage_services
+DESCRIPTION:SAMPLE DOCUMENT - FICTIONAL - FOR SOFTWARE DEMONSTRATION ONLY Page 5 SECTION II - QUOTATION DATA SHEET Clause 1.2 - Estimated Contract Value IDR 48 000 000 000 for thirty-six (36) months Clause 1.3 - 
+END:VEVENT
+END:VCALENDAR

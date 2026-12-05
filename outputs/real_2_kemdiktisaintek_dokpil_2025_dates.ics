@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TenderPilot Agent//EN
+BEGIN:VEVENT
+UID:tenderpilot-0-20251028@local
+DTSTART;VALUE=DATE:20251028
+SUMMARY:Pre-bid meeting / site visit - real_2_kemdiktisaintek_dokpil_2025
+DESCRIPTION:Pemberian Penjelasan 12.4 Apabila diperlukan  pemberian penjelasan lanjutan melalui Peninjauan lapangan akan dilaksanakan pada: Hari : Selasa Tanggal : 28 Oktober 2025 Waktu : 09:00 s.d 17:00 WIB Temp
+END:VEVENT
+END:VCALENDAR

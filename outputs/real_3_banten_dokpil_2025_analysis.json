@@ -1,0 +1,1184 @@
+{
+  "meta": {
+    "file_name": "real_3_banten_dokpil_2025.pdf",
+    "page_count": 63,
+    "sections": [
+      {
+        "title": "BAB II. PENGUMUMAN PEMILIHAN DENGAN PASCAKUALIFIKASI ..........................- 10 -",
+        "start_page": 3
+      },
+      {
+        "title": "BAB XI. DAFTAR KUANTITAS DAN HARGA/DAFTAR KELUARAN DAN HARGA .....- 173 -",
+        "start_page": 5
+      },
+      {
+        "title": "BAB XIII. PETUNJUK EVALUASI KEWAJARAN HARGA ..............................................- 192 -",
+        "start_page": 5
+      },
+      {
+        "title": "BAB I. UMUM",
+        "start_page": 6
+      },
+      {
+        "title": "BAB II. PENGUMUMAN PEMILIHAN DENGAN PASCAKUALIFIKASI",
+        "start_page": 10
+      },
+      {
+        "title": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)",
+        "start_page": 11
+      },
+      {
+        "title": "BAB IV. LEMBAR DATA PEMILIHAN (LDP)",
+        "start_page": 60
+      },
+      {
+        "title": "BAB V. LEMBAR DATA KUALIFIKASI (LDK)",
+        "start_page": 63
+      }
+    ],
+    "project_info": {},
+    "fact_count": 15,
+    "requirement_count": 46
+  },
+  "facts": [
+    {
+      "type": "performance_security",
+      "value": "5 percent",
+      "unit": "percent",
+      "page": 14,
+      "sentence": "- 14 - Paraf I Paraf II Paraf III e. peserta pemilihan dengan harga penawaran dibawah nilai nominal 80% (delapan puluh persen) HPS yang tidak bersedia menaikkan nilai Jaminan Pelaksanaan menjadi sebesar 5% (lima persen) HPS; f. pemenang Pemilihan mengundurkan diri sebelum penandatanganan Kontrak dengan alasan yang tidak dapat diterima oleh PPK; g."
+    },
+    {
+      "type": "estimated_contract_value",
+      "value": "Rp50.000.000.000,00",
+      "unit": "",
+      "page": 14,
+      "sentence": "Dalam hal pelaksanaan paket pekerjaan konstruksi dengan nilai pagu anggaran di atas Rp50.000.000.000,00 (lima puluh miliar rupiah), penyedia jasa pelaksana konstruksi diwajibkan memberikan alih pengalaman/ keahlian melalui sistem kerja praktik/magang."
+    },
+    {
+      "type": "estimated_contract_value",
+      "value": "Rp100.000.000.000,00",
+      "unit": "",
+      "page": 20,
+      "sentence": "3) Persyaratan peralatan utama harus memperhatikan: a) Jumlah jenis peralatan utama yang disyaratkan: 1) Untuk tender pekerjaan konstruksi dengan nilai HPS paling banyak Rp100.000.000.000,00 (seratus miliar"
+    },
+    {
+      "type": "estimated_contract_value",
+      "value": "Rp15.000.000.000,00",
+      "unit": "",
+      "page": 22,
+      "sentence": "8) Persyaratan pengalaman untuk personel manajerial selain Petugas Keselamatan Konstruksi/Ahli K3 Konstruksi/Ahli Keselamatan Konstruksi memperhatikan ketentuan: a) Untuk tender pekerjaan konstruksi kualifikasi usaha kecil dengan nilai HPS sampai dengan paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah), pengalaman yang disyaratkan paling lama 2 (dua) tahun. b) Untuk tender pekerjaan kon"
+    },
+    {
+      "type": "bid_security",
+      "value": "Rp10.000.000.000,00",
+      "unit": "",
+      "page": 25,
+      "sentence": "Dalam hal nilai HPS paling sedikit di atas Rp10.000.000.000,00 (sepuluh miliar rupiah), Jaminan Penawaran disampaikan sebagai bagian dari dokumen administrasi."
+    },
+    {
+      "type": "estimated_contract_value",
+      "value": "Rp10.000.000.000,00",
+      "unit": "",
+      "page": 25,
+      "sentence": "Dalam hal nilai HPS paling sedikit di atas Rp10.000.000.000,00 (sepuluh miliar rupiah), Jaminan Penawaran disampaikan sebagai bagian dari dokumen administrasi."
+    },
+    {
+      "type": "estimated_contract_value",
+      "value": "Rp 25.000.000.000,00",
+      "unit": "",
+      "page": 35,
+      "sentence": "(3) Dalam hal tender pekerjaan konstruksi yang diperuntukkan bagi percepatan pembangunan kesejahteraan di Provinsi Papua dan Provinsi Papua Barat dengan nilai pagu anggaran paling banyak Rp 25.000.000.000,00 (dua puluh lima miliar rupiah) Pokja Pemilihan"
+    },
+    {
+      "type": "retention",
+      "value": "5 percent",
+      "unit": "percent",
+      "page": 56,
+      "sentence": "Jaminan Pelaksanaan dikembalikan kepada Penyedia setelah: a. penyerahan seluruh pekerjaan; b. penyerahan Jaminan Pemeliharaan sebesar 5% (lima persen) dari harga Kontrak; dan/atau c. pembayaran termin terakhir/bulan terakhir/sekaligus telah dikurangi uang retensi sebesar 5% (lima persen) dari harga Kontrak (apabila diperlukan)."
+    },
+    {
+      "type": "performance_security",
+      "value": "80 percent",
+      "unit": "percent",
+      "page": 58,
+      "sentence": "Penandatanganan kontrak dilakukan setelah diterbitkan SPPBJ, dan setelah penyedia menyerahkan Jaminan Pelaksanaan, dengan ketentuan: a. nilai Jaminan Pelaksanaan untuk harga penawaran terkoreksi antara 80% (delapan puluh persen) sampai dengan 100% (seratus persen) nilai HPS adalah sebesar 5% (lima persen) dari nilai Kontrak; atau b. nilai Jaminan Pelaksanaan untuk harga penawaran atau penawaran te"
+    },
+    {
+      "type": "contract_duration",
+      "value": "150 (seratus lima puluh) hari",
+      "unit": "",
+      "page": 60,
+      "sentence": "Jangka Waktu Pelaksanaan Pekerjaan 1.3 dan 25.8 Jangka waktu pelaksanaan pekerjaan 150 (seratus lima puluh) hari kalender sejak SPMK."
+    },
+    {
+      "type": "estimated_contract_value",
+      "value": "Rp. 14.000.000.000,00",
+      "unit": "",
+      "page": 60,
+      "sentence": "D. Sumber Dana | 2 | 1. Pekerjaan ini dibiayai dari sumber\npendanaan : APBD Provinsi Banten TA 2025\n2. Pagu Anggaran: Rp. 14.000.000.000,00\n3. Harga Perkiraan Sendiri (HPS): Rp.\n13.628.443.000,00"
+    },
+    {
+      "type": "estimated_contract_value",
+      "value": "Rp25.000.000.000,00",
+      "unit": "",
+      "page": 61,
+      "sentence": "Paket pekerjaan dengan nilai pagu anggaran di atas Rp25.000.000.000,00 (dua puluh lima miliar rupiah) sampai dengan Rp50.000.000.000,00 (lima puluh miliar rupiah) No. Jenis Pekerjaan yang wajib disubkontrakkan Pekerjaan Spesialis pada Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi Spesialis) 1. __________________ 2. __________________ Dst Pekerjaan bukan Pekerjaan Utama (kepada Penyedi"
+    },
+    {
+      "type": "bid_validity",
+      "value": "60 (enam puluh) hari",
+      "unit": "",
+      "page": 62,
+      "sentence": "Masa berlaku Jaminan Penawaran sampai dengan 60 (enam puluh) hari kalender c."
+    },
+    {
+      "type": "bid_security",
+      "value": "Rp. 272.568.860,00",
+      "unit": "",
+      "page": 62,
+      "sentence": "H. Jaminan\nPenawaran | 23.2\n28.12.b.2) b)\ndan\n28.12.b.2) e) | Ketentuan Jaminan Penawaran:\na. Besarnya nilai nominal Jaminan Penawaran\nRp. 272.568.860,00;\nb. Masa berlaku Jaminan Penawaran sampai\ndengan 60 (enam puluh) hari kalender\nc. Dalam hal Jaminan Penawaran dicairkan,\nmaka dicairkan dan disetorkan pada KASDA\nProvinsi Banten."
+    },
+    {
+      "type": "currency",
+      "value": "IDR",
+      "unit": "",
+      "page": 14,
+      "sentence": "Dominant currency detected in monetary facts."
+    }
+  ],
+  "requirements": [
+    {
+      "requirement": "Dalam hal peserta melakukan KSO, maka peserta harus memiliki Perjanjian Kerja Sama Operasi yang: a. mencantumkan nama KSO sesuai dengan dokumen isian kualifikasi; b. mencantumkan nama perusahaan leadfirm KSO dan anggota KSO; c. mencantumkan pembagian modal (sharing) dari setiap perusahaan; d. mencantumkan nama individu dari leadfirm KSO sebagai pihak yang mewakili KSO; dan e. ditandatangani oleh setiap perusahaan yang tergabung dalam KSO.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 11,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Dalam melaksanakan KSO salah satu badan usaha anggota KSO harus menjadi pimpinan KSO (leadfirm).",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 12,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Leadfirm KSO harus memiliki kualifikasi setingkat atau lebih tinggi dari badan usaha anggota KSO.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 12,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Dalam hal pelaksanaan paket pekerjaan konstruksi dengan nilai pagu anggaran di atas Rp50.000.000.000,00 (lima puluh miliar rupiah), penyedia jasa pelaksana konstruksi diwajibkan memberikan alih pengalaman/ keahlian melalui sistem kerja praktik/magang.",
+      "category": "Technical",
+      "mandatory": true,
+      "page": 14,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Setiap tenaga ahli, teknisi/analis, dan operator yang akan melaksanakan pekerjaan wajib memiliki sertifikat kompetensi kerja.",
+      "category": "Technical",
+      "mandatory": true,
+      "page": 15,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "- 16 - Paraf I Paraf II Paraf III c) Khusus apabila ada evaluasi kewajaran harga di bawah 80% HPS: (1) Peserta pemilihan wajib mengisi Formulir Analisa Harga Satuan Pekerjaan (untuk bagian pekerjaan harga satuan); dan (2) Formulir Rincian Keluaran dan Harga (untuk bagian pekerjaan lumsum);",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 16,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Perubahan rancangan kontrak, spesifikasi teknis, gambar, dan/atau HPS, harus mendapatkan persetujuan PPK sebelum dituangkan dalam Adendum Dokumen Pemilihan.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 17,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Semua Dokumen Penawaran dan Kualifikasi harus menggunakan Bahasa Indonesia.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 18,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Metode pelaksanaan pekerjaan utama disyaratkan hanya untuk kualifikasi usaha besar harus memperhatikan : 1) Pekerjaan utama yang harus diuraikan metode pelaksanaannya ditetapkan berdasarkan pekerjaan yang nilai bobot biayanya tertinggi secara berurutan;",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 20,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "3) Persyaratan peralatan utama harus memperhatikan: a) Jumlah jenis peralatan utama yang disyaratkan: 1) Untuk tender pekerjaan konstruksi dengan nilai HPS paling banyak Rp100.000.000.000,00 (seratus miliar",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 20,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Rencana Keselamatan Konstruksi (RKK): Persyaratan dokumen RKK harus memperhatikan: 1) Menetapkan 1 (satu) uraian pekerjaan dan 1 (satu) identifikasi bahaya; dan 2) Uraian pekerjaan dan identifikasi bahaya sebagaimana dimaksud pada angka 1 didasarkan pada tingkat risiko terbesar dari seluruh uraian pekerjaan dan identifikasi bahaya yang telah ditetapkan PPK dalam rancangan konseptual sistem manajemen keselamatan konstruksi.",
+      "category": "HSE",
+      "mandatory": true,
+      "page": 23,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Biaya tidak langsung dan keuntungan serta biaya langsung termasuk untuk penyelenggaraan biaya pengawasan dan staf lapangan/tenaga ahli lapangan, administrasi kantor lapangan, konstruksi dan fasilitas sementara, transportasi, konsumsi, keamanan, kontrol kualitas dan pengujian, tenaga kerja, praktik/magang, serta semua pajak, bea, retribusi, dan pungutan lain yang sah yang harus dibayar oleh penyedia untuk pelaksanaan paket Pekerjaan Konstruksi ini telah diperhitungkan dalam total harga penawaran.",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 23,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Konsultasi dengan ahli terkait Keselamatan Konstruksi sebagaimana dimaksud pada angka 18.5 huruf h tidak diharuskan bagi Pekerjaan Konstruksi dengan Risiko Keselamatan Konstruksi kecil.",
+      "category": "HSE",
+      "mandatory": true,
+      "page": 23,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Semua harga dalam penawaran harus dalam bentuk mata uang Rupiah.",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 24,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Peserta wajib mengetahui dan melaksanakan ketentuan penggunaan sistem pengaman dokumen yang melekat pada SPSE.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 28,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Penawaran harus disampaikan melalui SPSE sesuai jadwal pada SPSE.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 28,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Dalam hal Pokja Pemilihan mengubah waktu batas akhir pemasukan penawaran maka harus menyampaikan/menginformasikan pada SPSE alasan yang dapat dipertanggungjawabkan.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 28,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Indikasi persekongkolan antar peserta memenuhi sekurang-kurangnya 2 (dua) indikasi di bawah ini: 1) kesamaan dalam Dokumen Penawaran, antara lain pada metode kerja, bahan, alat, analisa pendekatan teknis, koefisien, harga satuan dasar upah, bahan dan alat, harga satuan pekerjaan, dan/atau dukungan teknis;",
+      "category": "Commercial",
+      "mandatory": false,
+      "page": 31,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Evaluasi teknis dilakukan dengan sistem gugur dengan ketentuan: 1) Pokja Pemilihan menilai persyaratan teknis minimal yang harus dipenuhi dengan membandingkan pemenuhan persyaratan teknis sebagaimana tercantum dalam LDP;",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 33,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "(c) Untuk peralatan sewa, selain menyampaikan surat perjanjian sewa harus disertai dengan bukti kepemilikan/penguasaan terhadap peralatan dari pemberi sewa.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 33,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "(b) Kolom lain telah diisi kecuali kolom keterangan tidak wajib diisi (isian tidak dievaluasi);",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 37,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "(7) Pakta komitmen yang ditandatangani oleh pimpinan tertinggi perusahaan penyedia jasa sebagaimana dimaksud huruf e) angka (2) ditunjukkan dalam Rapat Persiapan Penandatanganan Kontrak dan diserahkan kepada Pejabat Penandatangan Kontrak. f) Dokumen lain yang disyaratkan (harus dengan persetujuan pejabat pimpinan tinggi madya untuk K/L atau pejabat pimpinan tinggi pratama untuk PD) sebagaimana tercantum dalam LDP, dengan ketentuan: (1) Kriteria evaluasi diuraikan secara rinci dan terukur;",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 37,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "(2) Persyaratan harus mempertimbangkan persaingan usaha yang sehat dan jangka waktu pemenuhan persyaratan. c.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 37,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "3) Apabila terdapat mata pembayaran yang harganya nol atau tidak ditulis maka dilakukan klarifikasi, kegiatan tersebut harus tetap",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 38,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "5) Peserta yang tidak menyampaikan rincian komponen biaya penerapan SMKK secara lengkap tidak digugurkan; dan 6) Peserta yang memenangkan tender dan tidak menyampaikan rincian komponen biaya penerapan SMKK secara lengkap, maka pada saat pelaksanaan pekerjaan harus melaksanakan semua komponen biaya penerapan SMKK. b.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 39,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Memiliki status valid keterangan Wajib Pajak berdasarkan hasil Konfirmasi Status Wajib Pajak; f.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 43,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Memiliki pengalaman paling kurang 1 (satu) pekerjaan konstruksi dalam kurun waktu 4 (empat) tahun terakhir, baik di lingkungan pemerintah maupun swasta termasuk pengalaman subkontrak; i.",
+      "category": "Technical",
+      "mandatory": false,
+      "page": 43,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "- 44 - Paraf I Paraf II Paraf III 2) Harus mempunyai 1 (satu) pengalaman pada bidang yang sama, untuk pengadaan dengan nilai paket pekerjaan paling sedikit di atas Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) sampai dengan paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah). j.",
+      "category": "Technical",
+      "mandatory": true,
+      "page": 44,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Pokja pemilihan melaksanakan pembuktian kualifikasi dengan ketentuan: a. sekurang-kurangnya 3 (tiga) peserta dengan penawaran terendah yang memenuhi persyaratan penawaran dan persyaratan kualifikasi; b. dalam hal terdapat peserta pada huruf a yang tidak lulus pembuktian kualifikasi, maka pokja mengundang penawar terendah berikutnya yang memenuhi persyaratan penawaran dan persyaratan kualifikasi sehingga mendapatkan 3 (tiga) peserta yang lulus pembuktian (apabila ada); c.",
+      "category": "Scope",
+      "mandatory": false,
+      "page": 44,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Dalam undangan pembuktian kualifikasi sudah menyebutkan dokumen yang wajib dibawa oleh peserta pada saat pembuktian kualifikasi.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 44,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Apabila peserta tidak dapat menghadiri pembuktian kualifikasi dengan alasan yang dapat diterima, maka Pokja Pemilihan dapat memperpanjang waktu pembuktian kualifikasi paling kurang 1 (satu) hari kerja.",
+      "category": "Scope",
+      "mandatory": false,
+      "page": 45,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Klarifikasi dan negosiasi harga tidak harus mengakibatkan turunnya harga penawaran.",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 46,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Penyanggah banding harus menyerahkan Jaminan Sanggah Banding asli yang ditujukan kepada Pokja Pemilihan sebagaimana tercantum dalam LDP.",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 50,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Masa berlaku Jaminan Sanggah Banding paling kurang 30 (tiga puluh) hari kalender sejak tanggal pengajuan sanggah banding sebagaimana tercantum dalam LDP.",
+      "category": "Commercial",
+      "mandatory": false,
+      "page": 50,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Peserta harus menyampaikan Jaminan Sanggah Banding asli secara langsung atau melalui pos/jasa pengiriman diterima Pokja Pemilihan sebelum batas akhir masa sanggah banding.",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 50,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "- 54 - Paraf I Paraf II Paraf III 39.5 Dalam SPPBJ dicantumkan bahwa penyedia harus menyiapkan Jaminan Pelaksanaan sebelum penandatanganan kontrak.",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 54,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "39.10 Penyedia wajib menerima penunjukan tersebut, dengan ketentuan: a. apabila yang bersangkutan mengundurkan diri dengan alasan yang dapat diterima secara obyektif",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 54,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "39.13 Pejabat Penandatangan Kontrak dan Penyedia wajib melaksanakan Rapat Persiapan Penandatanganan Kontrak setelah diterbitkan SPPBJ.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 55,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Jaminan Pelaksanaan harus dapat dicairkan tanpa syarat (unconditional) sebesar nilai jaminan dalam jangka waktu paling lambat 14 (empat belas) hari kerja setelah surat pernyataan wanprestasi dari Pejabat Penandatangan Kontrak diterima oleh penerbit Jaminan; j.",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 57,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Sebelum penandatanganan kontrak Pejabat Penandatangan Kontrak wajib memeriksa apakah pernyataan dalam Data Isian Kualifikasi masih berlaku.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 57,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Pejabat Penandatangan Kontrak dan Penyedia yang memenuhi ketentuan Rapat Persiapan Penandatanganan Kontrak wajib memeriksa konsep Kontrak meliputi substansi, bahasa, redaksional, angka dan huruf serta membubuhkan paraf pada setiap lembar Dokumen Kontrak.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 58,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Banyaknya rangkap kontrak dibuat sesuai kebutuhan, yaitu: a. sekurang-kurangnya 2 (dua) Kontrak asli, terdiri atas: 1) kontrak asli pertama untuk Pejabat Penandatangan Kontrak dibubuhi meterai pada bagian yang ditandatangani oleh penyedia; dan 2) kontrak asli kedua untuk penyedia dibubuhi meterai pada bagian yang ditandatangani oleh Pejabat Penandatangan Kontrak.",
+      "category": "Scope",
+      "mandatory": false,
+      "page": 58,
+      "section": "BAB III. INSTRUKSI KEPADA PESERTA (IKP)"
+    },
+    {
+      "requirement": "Pekerjaan utama yang harus diuraikan dalam metode pelaksanaan pekerjaan: No. Pekerjaan Utama 1. ___________________________ Dst. ___________________________ [diisi pekerjaan utama yang harus diuraikan dalam metode pelaksanaan pekerjaan, hanya untuk kualifikasi usaha besar] 2.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 60,
+      "section": "BAB IV. LEMBAR DATA PEMILIHAN (LDP)"
+    },
+    {
+      "requirement": "Paket pekerjaan dengan nilai pagu anggaran di atas Rp25.000.000.000,00 (dua puluh lima miliar rupiah) sampai dengan Rp50.000.000.000,00 (lima puluh miliar rupiah) No. Jenis Pekerjaan yang wajib disubkontrakkan Pekerjaan Spesialis pada Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi Spesialis) 1. __________________ 2. __________________ Dst Pekerjaan bukan Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi kualifikasi kecil) 1. __________________ 2. __________________ Dst b.",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 61,
+      "section": "BAB IV. LEMBAR DATA PEMILIHAN (LDP)"
+    },
+    {
+      "requirement": "Paket pekerjaan dengan nilai pagu anggaran di atas Rp50.000.000.000,00 (lima puluh miliar rupiah) No. Jenis Pekerjaan yang wajib disubkontrakkan Pekerjaan Spesialis pada Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi Spesialis) 1. __________________ 2. __________________",
+      "category": "Scope",
+      "mandatory": true,
+      "page": 61,
+      "section": "BAB IV. LEMBAR DATA PEMILIHAN (LDP)"
+    },
+    {
+      "requirement": "Peserta wajib menyampaikan analisa harga satuan pekerjaan sesuai yang diunggah oleh PPK 8.",
+      "category": "Commercial",
+      "mandatory": true,
+      "page": 62,
+      "section": "BAB IV. LEMBAR DATA PEMILIHAN (LDP)"
+    }
+  ],
+  "matrix": [
+    {
+      "requirement": "Provide performance security after award",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "5 percent",
+      "page": 14,
+      "risk": "Low",
+      "action": "Check bonding capacity with your bank before bidding; price the cost into the bid.",
+      "source_sentence": "- 14 - Paraf I Paraf II Paraf III e. peserta pemilihan dengan harga penawaran dibawah nilai nominal 80% (delapan puluh persen) HPS yang tidak bersedia menaikkan nilai Jaminan Pelaksanaan menjadi sebesar 5% (lima persen) HPS; f. pemenang Pemilihan mengundurkan diri sebelum penandatanganan Kontrak dengan alasan yang tidak dapat diterima oleh PPK; g.",
+      "fact_type": "performance_security"
+    },
+    {
+      "requirement": "Estimated contract value (budget reference)",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp50.000.000.000,00",
+      "page": 14,
+      "risk": "Low",
+      "action": "Use as ceiling reference for internal bid/no-bid costing.",
+      "source_sentence": "Dalam hal pelaksanaan paket pekerjaan konstruksi dengan nilai pagu anggaran di atas Rp50.000.000.000,00 (lima puluh miliar rupiah), penyedia jasa pelaksana konstruksi diwajibkan memberikan alih pengalaman/ keahlian melalui sistem kerja praktik/magang.",
+      "fact_type": "estimated_contract_value"
+    },
+    {
+      "requirement": "Estimated contract value (budget reference)",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp100.000.000.000,00",
+      "page": 20,
+      "risk": "Low",
+      "action": "Use as ceiling reference for internal bid/no-bid costing.",
+      "source_sentence": "3) Persyaratan peralatan utama harus memperhatikan: a) Jumlah jenis peralatan utama yang disyaratkan: 1) Untuk tender pekerjaan konstruksi dengan nilai HPS paling banyak Rp100.000.000.000,00 (seratus miliar",
+      "fact_type": "estimated_contract_value"
+    },
+    {
+      "requirement": "Estimated contract value (budget reference)",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp15.000.000.000,00",
+      "page": 22,
+      "risk": "Low",
+      "action": "Use as ceiling reference for internal bid/no-bid costing.",
+      "source_sentence": "8) Persyaratan pengalaman untuk personel manajerial selain Petugas Keselamatan Konstruksi/Ahli K3 Konstruksi/Ahli Keselamatan Konstruksi memperhatikan ketentuan: a) Untuk tender pekerjaan konstruksi kualifikasi usaha kecil dengan nilai HPS sampai dengan paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah), pengalaman yang disyaratkan paling lama 2 (dua) tahun. b) Untuk tender pekerjaan kon",
+      "fact_type": "estimated_contract_value"
+    },
+    {
+      "requirement": "Provide bid security in the required form and amount",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp10.000.000.000,00",
+      "page": 25,
+      "risk": "Medium",
+      "action": "Instruct bank/insurer at least 5 working days before the deadline; verify the prescribed form wording. Bid security equals about 40.0% of the estimated contract value (>3%).",
+      "source_sentence": "Dalam hal nilai HPS paling sedikit di atas Rp10.000.000.000,00 (sepuluh miliar rupiah), Jaminan Penawaran disampaikan sebagai bagian dari dokumen administrasi.",
+      "fact_type": "bid_security"
+    },
+    {
+      "requirement": "Estimated contract value (budget reference)",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp10.000.000.000,00",
+      "page": 25,
+      "risk": "Low",
+      "action": "Use as ceiling reference for internal bid/no-bid costing.",
+      "source_sentence": "Dalam hal nilai HPS paling sedikit di atas Rp10.000.000.000,00 (sepuluh miliar rupiah), Jaminan Penawaran disampaikan sebagai bagian dari dokumen administrasi.",
+      "fact_type": "estimated_contract_value"
+    },
+    {
+      "requirement": "Estimated contract value (budget reference)",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp 25.000.000.000,00",
+      "page": 35,
+      "risk": "Low",
+      "action": "Use as ceiling reference for internal bid/no-bid costing.",
+      "source_sentence": "(3) Dalam hal tender pekerjaan konstruksi yang diperuntukkan bagi percepatan pembangunan kesejahteraan di Provinsi Papua dan Provinsi Papua Barat dengan nilai pagu anggaran paling banyak Rp 25.000.000.000,00 (dua puluh lima miliar rupiah) Pokja Pemilihan",
+      "fact_type": "estimated_contract_value"
+    },
+    {
+      "requirement": "Retention is deducted from interim payments",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "5 percent",
+      "page": 56,
+      "risk": "Low",
+      "action": "Reflect retention in cash-flow forecast; track release conditions.",
+      "source_sentence": "Jaminan Pelaksanaan dikembalikan kepada Penyedia setelah: a. penyerahan seluruh pekerjaan; b. penyerahan Jaminan Pemeliharaan sebesar 5% (lima persen) dari harga Kontrak; dan/atau c. pembayaran termin terakhir/bulan terakhir/sekaligus telah dikurangi uang retensi sebesar 5% (lima persen) dari harga Kontrak (apabila diperlukan).",
+      "fact_type": "retention"
+    },
+    {
+      "requirement": "Provide performance security after award",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "80 percent",
+      "page": 58,
+      "risk": "Medium",
+      "action": "Check bonding capacity with your bank before bidding; price the cost into the bid. Performance security of 10% or more is a significant bonding burden.",
+      "source_sentence": "Penandatanganan kontrak dilakukan setelah diterbitkan SPPBJ, dan setelah penyedia menyerahkan Jaminan Pelaksanaan, dengan ketentuan: a. nilai Jaminan Pelaksanaan untuk harga penawaran terkoreksi antara 80% (delapan puluh persen) sampai dengan 100% (seratus persen) nilai HPS adalah sebesar 5% (lima persen) dari nilai Kontrak; atau b. nilai Jaminan Pelaksanaan untuk harga penawaran atau penawaran te",
+      "fact_type": "performance_security"
+    },
+    {
+      "requirement": "Complete the works / services within the contract period",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "150 (seratus lima puluh) hari",
+      "page": 60,
+      "risk": "Low",
+      "action": "Validate the duration against a resource-loaded programme.",
+      "source_sentence": "Jangka Waktu Pelaksanaan Pekerjaan 1.3 dan 25.8 Jangka waktu pelaksanaan pekerjaan 150 (seratus lima puluh) hari kalender sejak SPMK.",
+      "fact_type": "contract_duration"
+    },
+    {
+      "requirement": "Estimated contract value (budget reference)",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp. 14.000.000.000,00",
+      "page": 60,
+      "risk": "Low",
+      "action": "Use as ceiling reference for internal bid/no-bid costing.",
+      "source_sentence": "D. Sumber Dana | 2 | 1. Pekerjaan ini dibiayai dari sumber\npendanaan : APBD Provinsi Banten TA 2025\n2. Pagu Anggaran: Rp. 14.000.000.000,00\n3. Harga Perkiraan Sendiri (HPS): Rp.\n13.628.443.000,00",
+      "fact_type": "estimated_contract_value"
+    },
+    {
+      "requirement": "Estimated contract value (budget reference)",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp25.000.000.000,00",
+      "page": 61,
+      "risk": "Low",
+      "action": "Use as ceiling reference for internal bid/no-bid costing.",
+      "source_sentence": "Paket pekerjaan dengan nilai pagu anggaran di atas Rp25.000.000.000,00 (dua puluh lima miliar rupiah) sampai dengan Rp50.000.000.000,00 (lima puluh miliar rupiah) No. Jenis Pekerjaan yang wajib disubkontrakkan Pekerjaan Spesialis pada Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi Spesialis) 1. __________________ 2. __________________ Dst Pekerjaan bukan Pekerjaan Utama (kepada Penyedi",
+      "fact_type": "estimated_contract_value"
+    },
+    {
+      "requirement": "Keep the bid valid for the required validity period",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "60 (enam puluh) hari",
+      "page": 62,
+      "risk": "Low",
+      "action": "Confirm internal approvals and supplier quotations stay valid for the whole period.",
+      "source_sentence": "Masa berlaku Jaminan Penawaran sampai dengan 60 (enam puluh) hari kalender c.",
+      "fact_type": "bid_validity"
+    },
+    {
+      "requirement": "Provide bid security in the required form and amount",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "Rp. 272.568.860,00",
+      "page": 62,
+      "risk": "Medium",
+      "action": "Instruct bank/insurer at least 5 working days before the deadline; verify the prescribed form wording. Bid security equals about 1090.3% of the estimated contract value (>3%).",
+      "source_sentence": "H. Jaminan\nPenawaran | 23.2\n28.12.b.2) b)\ndan\n28.12.b.2) e) | Ketentuan Jaminan Penawaran:\na. Besarnya nilai nominal Jaminan Penawaran\nRp. 272.568.860,00;\nb. Masa berlaku Jaminan Penawaran sampai\ndengan 60 (enam puluh) hari kalender\nc. Dalam hal Jaminan Penawaran dicairkan,\nmaka dicairkan dan disetorkan pada KASDA\nProvinsi Banten.",
+      "fact_type": "bid_security"
+    },
+    {
+      "requirement": "Dalam hal peserta melakukan KSO, maka peserta harus memiliki Perjanjian Kerja Sama Operasi yang: a. mencantumkan nama KSO sesuai dengan dokumen isian kualifikasi; b. mencantumkan nama perusahaan leadfirm KSO dan anggota KSO; c. mencantumkan pembagian modal (sharing) dari setiap perusahaan; d. mencantumkan nama individu dari leadfirm KSO sebagai pihak yang mewakili KSO; dan e. ditandatangani oleh setiap perusahaan yang tergabung dalam KSO.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 11,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Dalam hal peserta melakukan KSO, maka peserta harus memiliki Perjanjian Kerja Sama Operasi yang: a. mencantumkan nama KSO sesuai dengan dokumen isian kualifikasi; b. mencantumkan nama perusahaan leadfirm KSO dan anggota KSO; c. mencantumkan pembagian modal (sharing) dari setiap perusahaan; d. mencantumkan nama individu dari leadfirm KSO sebagai pihak yang mewakili KSO; dan e. ditandatangani oleh setiap perusahaan yang tergabung dalam KSO.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Dalam melaksanakan KSO salah satu badan usaha anggota KSO harus menjadi pimpinan KSO (leadfirm).",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 12,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Dalam melaksanakan KSO salah satu badan usaha anggota KSO harus menjadi pimpinan KSO (leadfirm).",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Leadfirm KSO harus memiliki kualifikasi setingkat atau lebih tinggi dari badan usaha anggota KSO.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 12,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Leadfirm KSO harus memiliki kualifikasi setingkat atau lebih tinggi dari badan usaha anggota KSO.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Dalam hal pelaksanaan paket pekerjaan konstruksi dengan nilai pagu anggaran di atas Rp50.000.000.000,00 (lima puluh miliar rupiah), penyedia jasa pelaksana konstruksi diwajibkan memberikan alih pengalaman/ keahlian melalui sistem kerja praktik/magang.",
+      "category": "Technical",
+      "mandatory": true,
+      "value": "",
+      "page": 14,
+      "risk": "Low",
+      "action": "Collect project records, CVs and certificates that prove this requirement.",
+      "source_sentence": "Dalam hal pelaksanaan paket pekerjaan konstruksi dengan nilai pagu anggaran di atas Rp50.000.000.000,00 (lima puluh miliar rupiah), penyedia jasa pelaksana konstruksi diwajibkan memberikan alih pengalaman/ keahlian melalui sistem kerja praktik/magang.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Setiap tenaga ahli, teknisi/analis, dan operator yang akan melaksanakan pekerjaan wajib memiliki sertifikat kompetensi kerja.",
+      "category": "Technical",
+      "mandatory": true,
+      "value": "",
+      "page": 15,
+      "risk": "Low",
+      "action": "Collect project records, CVs and certificates that prove this requirement.",
+      "source_sentence": "Setiap tenaga ahli, teknisi/analis, dan operator yang akan melaksanakan pekerjaan wajib memiliki sertifikat kompetensi kerja.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "- 16 - Paraf I Paraf II Paraf III c) Khusus apabila ada evaluasi kewajaran harga di bawah 80% HPS: (1) Peserta pemilihan wajib mengisi Formulir Analisa Harga Satuan Pekerjaan (untuk bagian pekerjaan harga satuan); dan (2) Formulir Rincian Keluaran dan Harga (untuk bagian pekerjaan lumsum);",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 16,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "- 16 - Paraf I Paraf II Paraf III c) Khusus apabila ada evaluasi kewajaran harga di bawah 80% HPS: (1) Peserta pemilihan wajib mengisi Formulir Analisa Harga Satuan Pekerjaan (untuk bagian pekerjaan harga satuan); dan (2) Formulir Rincian Keluaran dan Harga (untuk bagian pekerjaan lumsum);",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Perubahan rancangan kontrak, spesifikasi teknis, gambar, dan/atau HPS, harus mendapatkan persetujuan PPK sebelum dituangkan dalam Adendum Dokumen Pemilihan.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 17,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Perubahan rancangan kontrak, spesifikasi teknis, gambar, dan/atau HPS, harus mendapatkan persetujuan PPK sebelum dituangkan dalam Adendum Dokumen Pemilihan.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Semua Dokumen Penawaran dan Kualifikasi harus menggunakan Bahasa Indonesia.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 18,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Semua Dokumen Penawaran dan Kualifikasi harus menggunakan Bahasa Indonesia.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Metode pelaksanaan pekerjaan utama disyaratkan hanya untuk kualifikasi usaha besar harus memperhatikan : 1) Pekerjaan utama yang harus diuraikan metode pelaksanaannya ditetapkan berdasarkan pekerjaan yang nilai bobot biayanya tertinggi secara berurutan;",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 20,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Metode pelaksanaan pekerjaan utama disyaratkan hanya untuk kualifikasi usaha besar harus memperhatikan : 1) Pekerjaan utama yang harus diuraikan metode pelaksanaannya ditetapkan berdasarkan pekerjaan yang nilai bobot biayanya tertinggi secara berurutan;",
+      "fact_type": ""
+    },
+    {
+      "requirement": "3) Persyaratan peralatan utama harus memperhatikan: a) Jumlah jenis peralatan utama yang disyaratkan: 1) Untuk tender pekerjaan konstruksi dengan nilai HPS paling banyak Rp100.000.000.000,00 (seratus miliar",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 20,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "3) Persyaratan peralatan utama harus memperhatikan: a) Jumlah jenis peralatan utama yang disyaratkan: 1) Untuk tender pekerjaan konstruksi dengan nilai HPS paling banyak Rp100.000.000.000,00 (seratus miliar",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Rencana Keselamatan Konstruksi (RKK): Persyaratan dokumen RKK harus memperhatikan: 1) Menetapkan 1 (satu) uraian pekerjaan dan 1 (satu) identifikasi bahaya; dan 2) Uraian pekerjaan dan identifikasi bahaya sebagaimana dimaksud pada angka 1 didasarkan pada tingkat risiko terbesar dari seluruh uraian pekerjaan dan identifikasi bahaya yang telah ditetapkan PPK dalam rancangan konseptual sistem manajemen keselamatan konstruksi.",
+      "category": "HSE",
+      "mandatory": true,
+      "value": "",
+      "page": 23,
+      "risk": "Low",
+      "action": "Prepare HSE evidence (plans, statistics, procedures) signed by HSE manager.",
+      "source_sentence": "Rencana Keselamatan Konstruksi (RKK): Persyaratan dokumen RKK harus memperhatikan: 1) Menetapkan 1 (satu) uraian pekerjaan dan 1 (satu) identifikasi bahaya; dan 2) Uraian pekerjaan dan identifikasi bahaya sebagaimana dimaksud pada angka 1 didasarkan pada tingkat risiko terbesar dari seluruh uraian pekerjaan dan identifikasi bahaya yang telah ditetapkan PPK dalam rancangan konseptual sistem manajemen keselamatan konstruksi.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Biaya tidak langsung dan keuntungan serta biaya langsung termasuk untuk penyelenggaraan biaya pengawasan dan staf lapangan/tenaga ahli lapangan, administrasi kantor lapangan, konstruksi dan fasilitas sementara, transportasi, konsumsi, keamanan, kontrol kualitas dan pengujian, tenaga kerja, praktik/magang, serta semua pajak, bea, retribusi, dan pungutan lain yang sah yang harus dibayar oleh penyedia untuk pelaksanaan paket Pekerjaan Konstruksi ini telah diperhitungkan dalam total harga penawaran.",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 23,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Biaya tidak langsung dan keuntungan serta biaya langsung termasuk untuk penyelenggaraan biaya pengawasan dan staf lapangan/tenaga ahli lapangan, administrasi kantor lapangan, konstruksi dan fasilitas sementara, transportasi, konsumsi, keamanan, kontrol kualitas dan pengujian, tenaga kerja, praktik/magang, serta semua pajak, bea, retribusi, dan pungutan lain yang sah yang harus dibayar oleh penyedia untuk pelaksanaan paket Pekerjaan Konstruksi ini telah diperhitungkan dalam total harga penawaran.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Konsultasi dengan ahli terkait Keselamatan Konstruksi sebagaimana dimaksud pada angka 18.5 huruf h tidak diharuskan bagi Pekerjaan Konstruksi dengan Risiko Keselamatan Konstruksi kecil.",
+      "category": "HSE",
+      "mandatory": true,
+      "value": "",
+      "page": 23,
+      "risk": "Low",
+      "action": "Prepare HSE evidence (plans, statistics, procedures) signed by HSE manager.",
+      "source_sentence": "Konsultasi dengan ahli terkait Keselamatan Konstruksi sebagaimana dimaksud pada angka 18.5 huruf h tidak diharuskan bagi Pekerjaan Konstruksi dengan Risiko Keselamatan Konstruksi kecil.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Semua harga dalam penawaran harus dalam bentuk mata uang Rupiah.",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 24,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Semua harga dalam penawaran harus dalam bentuk mata uang Rupiah.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Peserta wajib mengetahui dan melaksanakan ketentuan penggunaan sistem pengaman dokumen yang melekat pada SPSE.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 28,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Peserta wajib mengetahui dan melaksanakan ketentuan penggunaan sistem pengaman dokumen yang melekat pada SPSE.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Penawaran harus disampaikan melalui SPSE sesuai jadwal pada SPSE.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 28,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Penawaran harus disampaikan melalui SPSE sesuai jadwal pada SPSE.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Dalam hal Pokja Pemilihan mengubah waktu batas akhir pemasukan penawaran maka harus menyampaikan/menginformasikan pada SPSE alasan yang dapat dipertanggungjawabkan.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 28,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Dalam hal Pokja Pemilihan mengubah waktu batas akhir pemasukan penawaran maka harus menyampaikan/menginformasikan pada SPSE alasan yang dapat dipertanggungjawabkan.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Indikasi persekongkolan antar peserta memenuhi sekurang-kurangnya 2 (dua) indikasi di bawah ini: 1) kesamaan dalam Dokumen Penawaran, antara lain pada metode kerja, bahan, alat, analisa pendekatan teknis, koefisien, harga satuan dasar upah, bahan dan alat, harga satuan pekerjaan, dan/atau dukungan teknis;",
+      "category": "Commercial",
+      "mandatory": false,
+      "value": "",
+      "page": 31,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Indikasi persekongkolan antar peserta memenuhi sekurang-kurangnya 2 (dua) indikasi di bawah ini: 1) kesamaan dalam Dokumen Penawaran, antara lain pada metode kerja, bahan, alat, analisa pendekatan teknis, koefisien, harga satuan dasar upah, bahan dan alat, harga satuan pekerjaan, dan/atau dukungan teknis;",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Evaluasi teknis dilakukan dengan sistem gugur dengan ketentuan: 1) Pokja Pemilihan menilai persyaratan teknis minimal yang harus dipenuhi dengan membandingkan pemenuhan persyaratan teknis sebagaimana tercantum dalam LDP;",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 33,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Evaluasi teknis dilakukan dengan sistem gugur dengan ketentuan: 1) Pokja Pemilihan menilai persyaratan teknis minimal yang harus dipenuhi dengan membandingkan pemenuhan persyaratan teknis sebagaimana tercantum dalam LDP;",
+      "fact_type": ""
+    },
+    {
+      "requirement": "(c) Untuk peralatan sewa, selain menyampaikan surat perjanjian sewa harus disertai dengan bukti kepemilikan/penguasaan terhadap peralatan dari pemberi sewa.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 33,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "(c) Untuk peralatan sewa, selain menyampaikan surat perjanjian sewa harus disertai dengan bukti kepemilikan/penguasaan terhadap peralatan dari pemberi sewa.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "(b) Kolom lain telah diisi kecuali kolom keterangan tidak wajib diisi (isian tidak dievaluasi);",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 37,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "(b) Kolom lain telah diisi kecuali kolom keterangan tidak wajib diisi (isian tidak dievaluasi);",
+      "fact_type": ""
+    },
+    {
+      "requirement": "(7) Pakta komitmen yang ditandatangani oleh pimpinan tertinggi perusahaan penyedia jasa sebagaimana dimaksud huruf e) angka (2) ditunjukkan dalam Rapat Persiapan Penandatanganan Kontrak dan diserahkan kepada Pejabat Penandatangan Kontrak. f) Dokumen lain yang disyaratkan (harus dengan persetujuan pejabat pimpinan tinggi madya untuk K/L atau pejabat pimpinan tinggi pratama untuk PD) sebagaimana tercantum dalam LDP, dengan ketentuan: (1) Kriteria evaluasi diuraikan secara rinci dan terukur;",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 37,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "(7) Pakta komitmen yang ditandatangani oleh pimpinan tertinggi perusahaan penyedia jasa sebagaimana dimaksud huruf e) angka (2) ditunjukkan dalam Rapat Persiapan Penandatanganan Kontrak dan diserahkan kepada Pejabat Penandatangan Kontrak. f) Dokumen lain yang disyaratkan (harus dengan persetujuan pejabat pimpinan tinggi madya untuk K/L atau pejabat pimpinan tinggi pratama untuk PD) sebagaimana tercantum dalam LDP, dengan ketentuan: (1) Kriteria evaluasi diuraikan secara rinci dan terukur;",
+      "fact_type": ""
+    },
+    {
+      "requirement": "(2) Persyaratan harus mempertimbangkan persaingan usaha yang sehat dan jangka waktu pemenuhan persyaratan. c.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 37,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "(2) Persyaratan harus mempertimbangkan persaingan usaha yang sehat dan jangka waktu pemenuhan persyaratan. c.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "3) Apabila terdapat mata pembayaran yang harganya nol atau tidak ditulis maka dilakukan klarifikasi, kegiatan tersebut harus tetap",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 38,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "3) Apabila terdapat mata pembayaran yang harganya nol atau tidak ditulis maka dilakukan klarifikasi, kegiatan tersebut harus tetap",
+      "fact_type": ""
+    },
+    {
+      "requirement": "5) Peserta yang tidak menyampaikan rincian komponen biaya penerapan SMKK secara lengkap tidak digugurkan; dan 6) Peserta yang memenangkan tender dan tidak menyampaikan rincian komponen biaya penerapan SMKK secara lengkap, maka pada saat pelaksanaan pekerjaan harus melaksanakan semua komponen biaya penerapan SMKK. b.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 39,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "5) Peserta yang tidak menyampaikan rincian komponen biaya penerapan SMKK secara lengkap tidak digugurkan; dan 6) Peserta yang memenangkan tender dan tidak menyampaikan rincian komponen biaya penerapan SMKK secara lengkap, maka pada saat pelaksanaan pekerjaan harus melaksanakan semua komponen biaya penerapan SMKK. b.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Memiliki status valid keterangan Wajib Pajak berdasarkan hasil Konfirmasi Status Wajib Pajak; f.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 43,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Memiliki status valid keterangan Wajib Pajak berdasarkan hasil Konfirmasi Status Wajib Pajak; f.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Memiliki pengalaman paling kurang 1 (satu) pekerjaan konstruksi dalam kurun waktu 4 (empat) tahun terakhir, baik di lingkungan pemerintah maupun swasta termasuk pengalaman subkontrak; i.",
+      "category": "Technical",
+      "mandatory": false,
+      "value": "",
+      "page": 43,
+      "risk": "Low",
+      "action": "Collect project records, CVs and certificates that prove this requirement.",
+      "source_sentence": "Memiliki pengalaman paling kurang 1 (satu) pekerjaan konstruksi dalam kurun waktu 4 (empat) tahun terakhir, baik di lingkungan pemerintah maupun swasta termasuk pengalaman subkontrak; i.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "- 44 - Paraf I Paraf II Paraf III 2) Harus mempunyai 1 (satu) pengalaman pada bidang yang sama, untuk pengadaan dengan nilai paket pekerjaan paling sedikit di atas Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) sampai dengan paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah). j.",
+      "category": "Technical",
+      "mandatory": true,
+      "value": "",
+      "page": 44,
+      "risk": "Low",
+      "action": "Collect project records, CVs and certificates that prove this requirement.",
+      "source_sentence": "- 44 - Paraf I Paraf II Paraf III 2) Harus mempunyai 1 (satu) pengalaman pada bidang yang sama, untuk pengadaan dengan nilai paket pekerjaan paling sedikit di atas Rp2.500.000.000,00 (dua miliar lima ratus juta rupiah) sampai dengan paling banyak Rp15.000.000.000,00 (lima belas miliar rupiah). j.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Pokja pemilihan melaksanakan pembuktian kualifikasi dengan ketentuan: a. sekurang-kurangnya 3 (tiga) peserta dengan penawaran terendah yang memenuhi persyaratan penawaran dan persyaratan kualifikasi; b. dalam hal terdapat peserta pada huruf a yang tidak lulus pembuktian kualifikasi, maka pokja mengundang penawar terendah berikutnya yang memenuhi persyaratan penawaran dan persyaratan kualifikasi sehingga mendapatkan 3 (tiga) peserta yang lulus pembuktian (apabila ada); c.",
+      "category": "Scope",
+      "mandatory": false,
+      "value": "",
+      "page": 44,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Pokja pemilihan melaksanakan pembuktian kualifikasi dengan ketentuan: a. sekurang-kurangnya 3 (tiga) peserta dengan penawaran terendah yang memenuhi persyaratan penawaran dan persyaratan kualifikasi; b. dalam hal terdapat peserta pada huruf a yang tidak lulus pembuktian kualifikasi, maka pokja mengundang penawar terendah berikutnya yang memenuhi persyaratan penawaran dan persyaratan kualifikasi sehingga mendapatkan 3 (tiga) peserta yang lulus pembuktian (apabila ada); c.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Dalam undangan pembuktian kualifikasi sudah menyebutkan dokumen yang wajib dibawa oleh peserta pada saat pembuktian kualifikasi.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 44,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Dalam undangan pembuktian kualifikasi sudah menyebutkan dokumen yang wajib dibawa oleh peserta pada saat pembuktian kualifikasi.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Apabila peserta tidak dapat menghadiri pembuktian kualifikasi dengan alasan yang dapat diterima, maka Pokja Pemilihan dapat memperpanjang waktu pembuktian kualifikasi paling kurang 1 (satu) hari kerja.",
+      "category": "Scope",
+      "mandatory": false,
+      "value": "",
+      "page": 45,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Apabila peserta tidak dapat menghadiri pembuktian kualifikasi dengan alasan yang dapat diterima, maka Pokja Pemilihan dapat memperpanjang waktu pembuktian kualifikasi paling kurang 1 (satu) hari kerja.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Klarifikasi dan negosiasi harga tidak harus mengakibatkan turunnya harga penawaran.",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 46,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Klarifikasi dan negosiasi harga tidak harus mengakibatkan turunnya harga penawaran.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Penyanggah banding harus menyerahkan Jaminan Sanggah Banding asli yang ditujukan kepada Pokja Pemilihan sebagaimana tercantum dalam LDP.",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 50,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Penyanggah banding harus menyerahkan Jaminan Sanggah Banding asli yang ditujukan kepada Pokja Pemilihan sebagaimana tercantum dalam LDP.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Masa berlaku Jaminan Sanggah Banding paling kurang 30 (tiga puluh) hari kalender sejak tanggal pengajuan sanggah banding sebagaimana tercantum dalam LDP.",
+      "category": "Commercial",
+      "mandatory": false,
+      "value": "",
+      "page": 50,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Masa berlaku Jaminan Sanggah Banding paling kurang 30 (tiga puluh) hari kalender sejak tanggal pengajuan sanggah banding sebagaimana tercantum dalam LDP.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Peserta harus menyampaikan Jaminan Sanggah Banding asli secara langsung atau melalui pos/jasa pengiriman diterima Pokja Pemilihan sebelum batas akhir masa sanggah banding.",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 50,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Peserta harus menyampaikan Jaminan Sanggah Banding asli secara langsung atau melalui pos/jasa pengiriman diterima Pokja Pemilihan sebelum batas akhir masa sanggah banding.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "- 54 - Paraf I Paraf II Paraf III 39.5 Dalam SPPBJ dicantumkan bahwa penyedia harus menyiapkan Jaminan Pelaksanaan sebelum penandatanganan kontrak.",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 54,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "- 54 - Paraf I Paraf II Paraf III 39.5 Dalam SPPBJ dicantumkan bahwa penyedia harus menyiapkan Jaminan Pelaksanaan sebelum penandatanganan kontrak.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "39.10 Penyedia wajib menerima penunjukan tersebut, dengan ketentuan: a. apabila yang bersangkutan mengundurkan diri dengan alasan yang dapat diterima secara obyektif",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 54,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "39.10 Penyedia wajib menerima penunjukan tersebut, dengan ketentuan: a. apabila yang bersangkutan mengundurkan diri dengan alasan yang dapat diterima secara obyektif",
+      "fact_type": ""
+    },
+    {
+      "requirement": "39.13 Pejabat Penandatangan Kontrak dan Penyedia wajib melaksanakan Rapat Persiapan Penandatanganan Kontrak setelah diterbitkan SPPBJ.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 55,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "39.13 Pejabat Penandatangan Kontrak dan Penyedia wajib melaksanakan Rapat Persiapan Penandatanganan Kontrak setelah diterbitkan SPPBJ.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Jaminan Pelaksanaan harus dapat dicairkan tanpa syarat (unconditional) sebesar nilai jaminan dalam jangka waktu paling lambat 14 (empat belas) hari kerja setelah surat pernyataan wanprestasi dari Pejabat Penandatangan Kontrak diterima oleh penerbit Jaminan; j.",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 57,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Jaminan Pelaksanaan harus dapat dicairkan tanpa syarat (unconditional) sebesar nilai jaminan dalam jangka waktu paling lambat 14 (empat belas) hari kerja setelah surat pernyataan wanprestasi dari Pejabat Penandatangan Kontrak diterima oleh penerbit Jaminan; j.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Sebelum penandatanganan kontrak Pejabat Penandatangan Kontrak wajib memeriksa apakah pernyataan dalam Data Isian Kualifikasi masih berlaku.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 57,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Sebelum penandatanganan kontrak Pejabat Penandatangan Kontrak wajib memeriksa apakah pernyataan dalam Data Isian Kualifikasi masih berlaku.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Pejabat Penandatangan Kontrak dan Penyedia yang memenuhi ketentuan Rapat Persiapan Penandatanganan Kontrak wajib memeriksa konsep Kontrak meliputi substansi, bahasa, redaksional, angka dan huruf serta membubuhkan paraf pada setiap lembar Dokumen Kontrak.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 58,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Pejabat Penandatangan Kontrak dan Penyedia yang memenuhi ketentuan Rapat Persiapan Penandatanganan Kontrak wajib memeriksa konsep Kontrak meliputi substansi, bahasa, redaksional, angka dan huruf serta membubuhkan paraf pada setiap lembar Dokumen Kontrak.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Banyaknya rangkap kontrak dibuat sesuai kebutuhan, yaitu: a. sekurang-kurangnya 2 (dua) Kontrak asli, terdiri atas: 1) kontrak asli pertama untuk Pejabat Penandatangan Kontrak dibubuhi meterai pada bagian yang ditandatangani oleh penyedia; dan 2) kontrak asli kedua untuk penyedia dibubuhi meterai pada bagian yang ditandatangani oleh Pejabat Penandatangan Kontrak.",
+      "category": "Scope",
+      "mandatory": false,
+      "value": "",
+      "page": 58,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Banyaknya rangkap kontrak dibuat sesuai kebutuhan, yaitu: a. sekurang-kurangnya 2 (dua) Kontrak asli, terdiri atas: 1) kontrak asli pertama untuk Pejabat Penandatangan Kontrak dibubuhi meterai pada bagian yang ditandatangani oleh penyedia; dan 2) kontrak asli kedua untuk penyedia dibubuhi meterai pada bagian yang ditandatangani oleh Pejabat Penandatangan Kontrak.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Pekerjaan utama yang harus diuraikan dalam metode pelaksanaan pekerjaan: No. Pekerjaan Utama 1. ___________________________ Dst. ___________________________ [diisi pekerjaan utama yang harus diuraikan dalam metode pelaksanaan pekerjaan, hanya untuk kualifikasi usaha besar] 2.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 60,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Pekerjaan utama yang harus diuraikan dalam metode pelaksanaan pekerjaan: No. Pekerjaan Utama 1. ___________________________ Dst. ___________________________ [diisi pekerjaan utama yang harus diuraikan dalam metode pelaksanaan pekerjaan, hanya untuk kualifikasi usaha besar] 2.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Paket pekerjaan dengan nilai pagu anggaran di atas Rp25.000.000.000,00 (dua puluh lima miliar rupiah) sampai dengan Rp50.000.000.000,00 (lima puluh miliar rupiah) No. Jenis Pekerjaan yang wajib disubkontrakkan Pekerjaan Spesialis pada Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi Spesialis) 1. __________________ 2. __________________ Dst Pekerjaan bukan Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi kualifikasi kecil) 1. __________________ 2. __________________ Dst b.",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 61,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Paket pekerjaan dengan nilai pagu anggaran di atas Rp25.000.000.000,00 (dua puluh lima miliar rupiah) sampai dengan Rp50.000.000.000,00 (lima puluh miliar rupiah) No. Jenis Pekerjaan yang wajib disubkontrakkan Pekerjaan Spesialis pada Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi Spesialis) 1. __________________ 2. __________________ Dst Pekerjaan bukan Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi kualifikasi kecil) 1. __________________ 2. __________________ Dst b.",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Paket pekerjaan dengan nilai pagu anggaran di atas Rp50.000.000.000,00 (lima puluh miliar rupiah) No. Jenis Pekerjaan yang wajib disubkontrakkan Pekerjaan Spesialis pada Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi Spesialis) 1. __________________ 2. __________________",
+      "category": "Scope",
+      "mandatory": true,
+      "value": "",
+      "page": 61,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Paket pekerjaan dengan nilai pagu anggaran di atas Rp50.000.000.000,00 (lima puluh miliar rupiah) No. Jenis Pekerjaan yang wajib disubkontrakkan Pekerjaan Spesialis pada Pekerjaan Utama (kepada Penyedia Jasa Pekerjaan Konstruksi Spesialis) 1. __________________ 2. __________________",
+      "fact_type": ""
+    },
+    {
+      "requirement": "Peserta wajib menyampaikan analisa harga satuan pekerjaan sesuai yang diunggah oleh PPK 8.",
+      "category": "Commercial",
+      "mandatory": true,
+      "value": "",
+      "page": 62,
+      "risk": "Low",
+      "action": "Prepare evidence / compliance document and include it in the bid.",
+      "source_sentence": "Peserta wajib menyampaikan analisa harga satuan pekerjaan sesuai yang diunggah oleh PPK 8.",
+      "fact_type": ""
+    }
+  ],
+  "gonogo": {
+    "score": 72.5,
+    "recommendation": "GO WITH NOTES",
+    "breakdown": {
+      "data_completeness": {
+        "score": 12.5,
+        "max": 20,
+        "notes": "5/8 core commercial facts found: bid_security, bid_validity, performance_security, contract_duration, estimated_contract_value"
+      },
+      "security_penalty_burden": {
+        "score": 25.0,
+        "max": 25,
+        "notes": "No heavy security/penalty burden detected."
+      },
+      "schedule_realism": {
+        "score": 12.0,
+        "max": 20,
+        "notes": "short duration (~150 days) for a large document/scope (-8)"
+      },
+      "experience_burden": {
+        "score": 15,
+        "max": 15,
+        "notes": "0 strict experience/qualification thresholds detected (none)."
+      },
+      "payment_terms": {
+        "score": 8.0,
+        "max": 20,
+        "notes": "payment period not found (-12)"
+      }
+    },
+    "red_flags": [
+      {
+        "flag": "Submission Deadline not found in the document",
+        "reason": "A core commercial term could not be located by the extractor; verify manually before deciding.",
+        "page": null
+      },
+      {
+        "flag": "Liquidated Damages not found in the document",
+        "reason": "A core commercial term could not be located by the extractor; verify manually before deciding.",
+        "page": null
+      },
+      {
+        "flag": "Payment Terms not found in the document",
+        "reason": "A core commercial term could not be located by the extractor; verify manually before deciding.",
+        "page": null
+      }
+    ]
+  }
+}

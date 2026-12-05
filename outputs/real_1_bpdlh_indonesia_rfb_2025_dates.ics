@@ -1,0 +1,10 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TenderPilot Agent//EN
+BEGIN:VEVENT
+UID:tenderpilot-0-20251010@local
+DTSTART;VALUE=DATE:20251010
+SUMMARY:BID SUBMISSION DEADLINE - real_1_bpdlh_indonesia_rfb_2025
+DESCRIPTION:Submission and Opening of Bids ITB 23.1 For Bid submission purposes only  the Employer’s address is: Attention: procurement committee of Indonesian Environmental Fund Electronic mail address: pokja.pe
+END:VEVENT
+END:VCALENDAR

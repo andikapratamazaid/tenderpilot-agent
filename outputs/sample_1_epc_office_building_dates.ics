@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//TenderPilot Agent//EN
+BEGIN:VEVENT
+UID:tenderpilot-0-20260128@local
+DTSTART;VALUE=DATE:20260128
+SUMMARY:Pre-bid meeting / site visit - sample_1_epc_office_building
+DESCRIPTION:1.4 A pre-bid meeting will be held on 28 January 2026 at 10:00 hours at the Employer's office in Jakarta.
+END:VEVENT
+BEGIN:VEVENT
+UID:tenderpilot-1-20260227@local
+DTSTART;VALUE=DATE:20260227
+SUMMARY:BID SUBMISSION DEADLINE - sample_1_epc_office_building
+DESCRIPTION:SAMPLE DOCUMENT - FICTIONAL - FOR SOFTWARE DEMONSTRATION ONLY Page 6 SECTION II - BID DATA SHEET ITB Clause 1.2 - Estimated Contract Value USD 7 500 000 (excluding VAT) ITB Clause 1.3 - Deadline for S
+END:VEVENT
+END:VCALENDAR
